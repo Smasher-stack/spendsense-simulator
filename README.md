@@ -1,73 +1,84 @@
-# Welcome to your Lovable project
+# Spendsense Simulator
 
-## Project info
+A modern, high-performance financial simulation application built with React, Vite, and TypeScript. This project leverages the power of Shadcn UI for a sleek and accessible component library, Supabase for backend services, and Recharts for data visualization.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## 🚀 Technologies Used
 
-## How can I edit this code?
+This project is built using the following technologies:
 
-There are several ways of editing your application.
+- **Frontend Framework:** [React](https://react.dev/) (v18)
+- **Build Tool:** [Vite](https://vitejs.dev/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **UI Components:** [Shadcn UI](https://ui.shadcn.com/) (based on [Radix UI](https://www.radix-ui.com/))
+- **State Management:** [Zustand](https://docs.pmnd.rs/zustand/getting-started/introduction)
+- **Routing:** [React Router](https://reactrouter.com/)
+- **Data Fetching:** [TanStack Query](https://tanstack.com/query/latest)
+- **Form Management:** [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/)
+- **Charts:** [Recharts](https://recharts.org/)
+- **Backend:** [Supabase](https://supabase.com/)
+- **Icons:** [Lucide React](https://lucide.dev/)
 
-**Use Lovable**
+## 🛠️ Installation & Setup
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Follow these steps to get the project running locally:
 
-Changes made via Lovable will be committed automatically to this repo.
+1.  **Clone the repository:**
+    ```bash
+    git clone <repository-url>
+    cd spendsense-simulator
+    ```
 
-**Use your preferred IDE**
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    # or
+    yarn install
+    # or
+    pnpm install
+    # or
+    bun install
+    ```
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+3.  **Environment Setup:**
+    Ensure you have a `.env` file in the root directory with the necessary environment variables (e.g., Supabase credentials).
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+4.  **Run the development server:**
+    ```bash
+    npm run dev
+    ```
 
-Follow these steps:
+5.  **Build for production:**
+    ```bash
+    npm run build
+    ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 📂 Project Structure
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+src/
+├── components/   # Reusable UI components
+├── pages/        # Application pages
+├── hooks/        # Custom React hooks
+├── lib/          # Utility functions and libraries
+├── store/        # State management (Zustand)
+├── types/        # TypeScript type definitions
+├── integrations/ # External service integrations (e.g., Supabase)
+└── App.tsx       # Main application component
 ```
 
-**Edit a file directly in GitHub**
+## ✨ Features
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+- **Interactive Dashboard:** Visualizations of financial data using Recharts.
+- **Responsive Design:** Fully responsive layout optimized for all devices.
+- **Authentication:** Secure user authentication powered by Supabase.
+- **Data Management:** Efficient data fetching and caching with TanStack Query.
+- **Modern UI:** accessible and customizable components via Shadcn UI.
 
-**Use GitHub Codespaces**
+## 🤝 Contributing
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-## What technologies are used for this project?
+## 📄 License
 
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This project is licensed under the MIT License.
